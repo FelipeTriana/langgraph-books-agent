@@ -1,0 +1,25 @@
+[tool.poetry]
+package-mode = false
+
+[project]
+name = "langgraph-rag"
+version = "0.1.0"
+description = "RAG agent using LangGraph + Ollama — port of the openai-agents-sdk version"
+authors = [
+    {name = "Felipe Triana", email = "trianagomezfelipe@gmail.com"}
+]
+readme = "README.md"
+requires-python = "^3.10"
+dependencies = [
+    "langgraph (>=0.2.0,<1.0.0)",
+    "openai (>=1.0.0,<3.0.0)",
+    "python-dotenv (>=1.2.2,<2.0.0)",
+    "pymupdf (>=1.27.2.2,<2.0.0.0)",
+    "chromadb (>=1.5.5,<2.0.0)",
+    "sentence-transformers (>=5.3.0,<6.0.0)",
+    "typing-extensions (>=4.0.0,<5.0.0)"
+]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
